@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="page">
+    <div id="navBar">
+      <div id="navBarLeft">
+        <button id="menuBtn">☰</button>
+      </div>
+      <h2 id="navBarTitle">App name</h2>
+      <div id="navBarRight">
+        <button id="notificationsBtn" aria-label="Benachrichtigungen">
+          <svg viewBox="0 0 20 24" width="20" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 17h10M7 17v-5a3 3 0 0 1 6 0v5M9.5 20h1" />
+            <path d="M10 4a2 2 0 0 0-2 2" />
+          </svg>
+        </button>
+        <button id="imagesBtn" aria-label="Bilder">
+          <svg viewBox="0 0 20 24" width="20" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="14" height="14" rx="2" />
+            <circle cx="7" cy="9" r="1.5" />
+            <path d="M3 16l4-4 3 3 2-2 5 6" />
+          </svg>
+        </button>
+        <button id="themeBtn" aria-label="Design">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 3V1M12 23v-2M3 12H1M23 12h-2M5.5 5.5L4 4M19.5 19.5L18 18M18.5 5.5L20 4M4.5 19.5L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="content">
+      <div id="headerDiv">
+        <div id="header">
+          <h1 id="title">Dein Bereich.</h1>
+          <p id="description">Deine Lieblingsseiten an einem Ort.</p>
+        </div>
+        <div id="buttonsDiv">
+          <button id="goodnewsBtn">GoodNews</button>
+          <button id="googleBtn">Google</button>
+          <button class="orangeBtn"id="addWebsiteBtn">+ Website hinzufügen</button>
+        </div>
+      </div>
+      <button class="orangeBtn" id="suggestionBtn">Vorschlag machen</button>
+      <div class="websiteDiv">
+        <div id="websiteMiscDiv">
+          <input type="text" id="websiteSearch" placeholder="Websites durchsuchen...">
+
+        </div>
+        <div id="websites">
+          <div class="websiteItem">
+            <div class="websiteIcons">
+              <div class="websiteIcon" id="websiteIcon1">
+                <p class="websiteIconText">w</p>
+              </div>
+              <div class="websiteActions">
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Favorit">
+                  <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+                </svg>
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-label="Weitere Optionen">
+                  <circle cx="5" cy="12" r="1.5" />
+                  <circle cx="12" cy="12" r="1.5" />
+                  <circle cx="19" cy="12" r="1.5" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="websiteName" id="websiteName1">Website 1</h3>
+            <p class="websiteUrl" id="websiteUrl1">https://www.website1.com</p>
+          </div>
+          <div class="websiteItem">
+            <div class="websiteIcons">
+              <div class="websiteIcon" id="websiteIcon1">
+                <p class="websiteIconText">w</p>
+              </div>
+              <div class="websiteActions">
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Favorit">
+                  <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+                </svg>
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-label="Weitere Optionen">
+                  <circle cx="5" cy="12" r="1.5" />
+                  <circle cx="12" cy="12" r="1.5" />
+                  <circle cx="19" cy="12" r="1.5" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="websiteName" id="websiteName1">Website 1</h3>
+            <p class="websiteUrl" id="websiteUrl1">https://www.website1.com</p>
+          </div>
+          <div class="websiteItem">
+            <div class="websiteIcons">
+              <div class="websiteIcon" id="websiteIcon1">
+                <p class="websiteIconText">w</p>
+              </div>
+              <div class="websiteActions">
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Favorit">
+                  <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+                </svg>
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-label="Weitere Optionen">
+                  <circle cx="5" cy="12" r="1.5" />
+                  <circle cx="12" cy="12" r="1.5" />
+                  <circle cx="19" cy="12" r="1.5" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="websiteName" id="websiteName1">Website 1</h3>
+            <p class="websiteUrl" id="websiteUrl1">https://www.website1.com</p>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
