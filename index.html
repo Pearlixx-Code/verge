@@ -47,6 +47,21 @@
           <button id="googleBtn">Google</button>
           <button class="orangeBtn"id="addWebsiteBtn">+ Website hinzufügen</button>
         </div>
+        <div id="addWebsiteModal" class="modal">
+          <div class="modal-content">
+            <h2>Website hinzufügen</h2>
+            <form id="addWebsiteForm">
+              <label for="websiteNameInput" class="greyLabel">NAME</label>
+              <input type="text" id="websiteNameInput" placeholder="Name der Website">
+              <label for="websiteUrlInput" class="greyLabel">WEBSITE-ADRESSE</label>
+              <input type="text" id="websiteUrlInput" placeholder="URL der Website">
+              <div class="modalActions">
+                <button type="button" id="cancelWebsiteBtn">Abbrechen</button>
+                <button type="submit" id="addWebsiteConfirmBtn">Website hinzufügen</button>
+              </div>
+            </form>
+          </div>
+        </div>
       </div>
       <button class="orangeBtn" id="suggestionBtn">Vorschlag machen</button>
       <div class="websiteDiv">

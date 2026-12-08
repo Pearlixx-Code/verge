@@ -1,7 +1,9 @@
 const googleBtn = document.getElementById('googleBtn');
 const goodnewsBtn = document.getElementById('goodnewsBtn');
 const addWebsiteBtn = document.getElementById('addWebsiteBtn');
-
+const addWebsiteForm = document.getElementById('addWebsiteForm');
+const cancelWebsiteBtn = document.getElementById('cancelWebsiteBtn');
+const addWebsiteConfirmBtn = document.getElementById('addWebsiteConfirmBtn');
 
 googleBtn.addEventListener('click', () => {
     window.location.href = "https://www.google.com";
@@ -12,5 +14,49 @@ goodnewsBtn.addEventListener('click', () => {
 });
 
 addWebsiteBtn.addEventListener('click', () => {
-    modal.style.display = "block";
+    const modal = document.getElementById('addWebsiteModal');
+    modal.style.display = 'block';
+});
+cancelWebsiteBtn.addEventListener('click', () => {
+    const modal = document.getElementById('addWebsiteModal');
+    modal.style.display = 'none';
+});
+addWebsiteConfirmBtn.addEventListener('click', (event) => {
+    const websiteName = document.getElementById('websiteNameInput').value;
+    const websiteLink = document.getElementById('websiteUrlInput').value;
+    const modal = document.getElementById('addWebsiteModal');
+    const websiteUrl = `https://${websiteLink}`;
+
+    event.preventDefault();
+    if (websiteName && websiteLink) {
+        const newWebsite = document.createElement('div');
+        const websitesContainer = document.getElementById('websites');
+        const firstLetter = websiteName.charAt(0).toLowerCase();
+
+        newWebsite.innerHTML = `
+            <div class="websiteIcons">
+              <div class="websiteIcon">
+                <p class="websiteIconText">${firstLetter}</p>
+              </div>
+              <div class="websiteActions">
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Favorit">
+                  <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+                </svg>
+                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-label="Weitere Optionen">
+                  <circle cx="5" cy="12" r="1.5" />
+                  <circle cx="12" cy="12" r="1.5" />
+                  <circle cx="19" cy="12" r="1.5" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="websiteName">${websiteName}</h3>
+            <p class="websiteUrl">${websiteUrl}</p>
+        `;
+        
+        websitesContainer.appendChild(newWebsite);
+        newWebsite.classList.add('websiteItem');
+
+        addWebsiteForm.reset();
+        modal.style.display = 'none';
+    }
 });
