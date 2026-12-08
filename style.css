@@ -7,6 +7,28 @@ body {
     margin: 0;
     font-weight: bold;
 }
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.modal-content {
+    background-color: #1d1d1d;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
 button {
     background-color: #1d1d1d;
     color: #ffffff;
@@ -187,4 +209,81 @@ button {
 .websiteUrl {
     font-size: 12px;
     color: #b3b3b385;
+}
+#addWebsiteModal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+
+}
+#addWebsiteModal .modal-content {
+    background-color: #141414;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #2c2c2c;
+    width: 40%;
+    max-width: 500px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+#addWebsiteForm {
+    display: flex;
+    flex-direction: column;
+}
+#addWebsiteForm input {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #3b3b3b;
+    background-color: #252525;
+    color: white;
+}
+#addWebsiteForm button {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+#addWebsiteConfirmBtn {
+    background-color: #ffa200;
+    color: black;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#addWebsiteForm label {
+    color:#666666;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 0;
+    font-size: 12px;
+    font-weight: bold;
+    padding-left: 0px;
+}
+.greyLabel {
+    color: #666666;
+    font-size: 12px;
+    margin: 0;
+}
+#addWebsiteForm input:focus {
+    outline: none;
+    border-color: #ffa200;
+}
+#cancelWebsiteBtn {
+    background-color: #1d1d1d;
+    color: white;
+    border: 1px solid #363636;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #252525;
 }
