@@ -29,10 +29,14 @@ addWebsiteConfirmBtn.addEventListener('click', (event) => {
 
     event.preventDefault();
     if (websiteName && websiteLink) {
-        const newWebsite = document.createElement('div');
+        const newWebsite = document.createElement('a');
         const websitesContainer = document.getElementById('websites');
         const firstLetter = websiteName.charAt(0).toLowerCase();
 
+        newWebsite.href = websiteUrl;
+        newWebsite.target = '_blank';
+        newWebsite.rel = 'noopener noreferrer';
+        
         newWebsite.innerHTML = `
             <div class="websiteIcons">
               <div class="websiteIcon">
