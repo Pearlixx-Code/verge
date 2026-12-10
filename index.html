@@ -81,13 +81,34 @@
                     <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
                   </svg>
                 </button>
-                <button type="button" class="websiteActionBtn optionsBtn" aria-label="Weitere Optionen">
-                  <svg class="websiteActionIcon optionsIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
-                    <circle cx="5" cy="12" r="1.5" />
-                    <circle cx="12" cy="12" r="1.5" />
-                    <circle cx="19" cy="12" r="1.5" />
-                  </svg>
-                </button>
+                <div class="optionsDropdown">
+                  <button type="button" class="websiteActionBtn optionsBtn" aria-label="Weitere Optionen">
+                    <svg class="websiteActionIcon optionsIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                      <circle cx="5" cy="12" r="1.5" />
+                      <circle cx="12" cy="12" r="1.5" />
+                      <circle cx="19" cy="12" r="1.5" />
+                    </svg>
+                  </button>
+                  <div class="optionsDropdownContent">
+                    <button type="button" class="dropdownOptionBtn editBtn" id="editWebsiteBtn" aria-haspopup="dialog" aria-controls="editWebsiteModal">Bearbeiten</button>
+                    <button type="button" class="dropdownOptionBtn deleteBtn">Löschen</button>
+                  </div>
+                  <div class="modal editWebsiteModal" role="dialog" aria-modal="true" aria-labelledby="editWebsiteModalTitle">
+                    <div class="modal-content">
+                      <h2 class="editWebsiteModalTitle">Website bearbeiten</h2>
+                      <form class="editWebsiteForm">
+                        <label class="greyLabel" for="editWebsiteNameInput">NAME</label>
+                        <input type="text" class="editWebsiteNameInput" placeholder="Name der Website">
+                        <label class="greyLabel" for="editWebsiteUrlInput">WEBSITE-ADRESSE</label>
+                        <input type="text" class="editWebsiteUrlInput" placeholder="URL der Website">
+                        <div class="modalActions">
+                          <button type="button" class="cancelEditWebsiteBtn">Abbrechen</button>
+                          <button type="submit" class="saveEditWebsiteBtn">Änderungen speichern</button>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
             <h3 class="websiteName" id="websiteName1">Website 1</h3>
@@ -113,7 +134,7 @@
                 </button>
               </div>
             </div>
-            <h3 class="websiteName" id="websiteName1">Website 1</h3>
+            <h3 class="websiteName" id="websiteName1">Website 2</h3>
             <p class="websiteUrl" id="websiteUrl1">https://www.website1.com</p>
           </a>
           <a class="websiteItem" href="https://www.wikipedia.org" target="_blank" rel="noopener noreferrer">
@@ -136,7 +157,7 @@
                 </button>
               </div>
             </div>
-            <h3 class="websiteName" id="websiteName1">Website 1</h3>
+            <h3 class="websiteName" id="websiteName1">Website 3</h3>
             <p class="websiteUrl" id="websiteUrl1">https://www.website1.com</p>
           </a>
           

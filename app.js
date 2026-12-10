@@ -4,6 +4,10 @@ const addWebsiteBtn = document.getElementById('addWebsiteBtn');
 const addWebsiteForm = document.getElementById('addWebsiteForm');
 const cancelWebsiteBtn = document.getElementById('cancelWebsiteBtn');
 const addWebsiteConfirmBtn = document.getElementById('addWebsiteConfirmBtn');
+const websiteOptionsBtn = document.querySelector('.optionsBtn');
+
+
+
 
 googleBtn.addEventListener('click', () => {
     window.location.href = "https://www.google.com";
@@ -63,4 +67,32 @@ addWebsiteConfirmBtn.addEventListener('click', (event) => {
         addWebsiteForm.reset();
         modal.style.display = 'none';
     }
+});
+
+
+
+
+websiteOptionsBtn.addEventListener('click', (event) => {
+    event.preventDefault();
+    const websiteItem = event.target.closest('.websiteItem');
+    const optionsContent = websiteItem.querySelector('.optionsDropdownContent');
+    optionsContent.style.display = 'flex';
+
+
+    const editBtn = optionsContent.querySelector('.editBtn');
+    const deleteBtn = optionsContent.querySelector('.deleteBtn');
+
+    editBtn.addEventListener('click', (event) => {
+        event.preventDefault();
+        const websiteName = websiteItem.querySelector('.websiteName').textContent;
+        const websiteUrl = websiteItem.querySelector('.websiteUrl').textContent;
+        const editModal = document.querySelector('.editWebsiteModal');
+        
+        editModal.style.display = 'block';
+
+    });
+    deleteBtn.addEventListener('click', (event) => {
+        event.preventDefault();
+        websiteItem.remove();
+    });
 });

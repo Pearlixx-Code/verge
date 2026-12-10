@@ -295,3 +295,49 @@ button {
     cursor: pointer;
     background-color: #252525;
 }
+.optionsDropdown {
+    position: relative;
+    display: inline-block;
+}
+.optionsDropdownContent {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    flex-direction: column;
+    background-color: #1d1d1d;
+    border: 1px solid #3b3b3b;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 200;
+    width: 100px;
+}
+.dropdownOptionBtn { 
+    background-color: #1d1d1d;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 200;
+}
+.deleteBtn {
+    color: #ff4d4d;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.editWebsiteModal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
