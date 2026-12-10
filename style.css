@@ -176,6 +176,14 @@ button {
     justify-content: space-between;
     width: 100%;
 }
+.websiteActionBtn {
+    background-color: none;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
     
 .websiteIcon {
     width: 50px;
@@ -194,7 +202,7 @@ button {
     width: 22px;
     height: 22px;
 }
-.websiteActions {
+.ions {
     display: flex;
     flex-direction: row;
     align-items: center;
