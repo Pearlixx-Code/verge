@@ -56,8 +56,8 @@
               <label for="websiteUrlInput" class="greyLabel">WEBSITE-ADRESSE</label>
               <input type="text" id="websiteUrlInput" placeholder="URL der Website">
               <div class="modalActions">
-                <button type="button" id="cancelWebsiteBtn">Abbrechen</button>
-                <button type="submit" id="addWebsiteConfirmBtn">Website hinzufügen</button>
+                <button type="button" id="cancelWebsiteBtn" class="cancelBtn">Abbrechen</button>
+                <button type="submit" id="addWebsiteConfirmBtn" class="orangeBtn">Website hinzufügen</button>
               </div>
             </form>
           </div>
@@ -92,21 +92,6 @@
                   <div class="optionsDropdownContent">
                     <button type="button" class="dropdownOptionBtn editBtn" id="editWebsiteBtn" aria-haspopup="dialog" aria-controls="editWebsiteModal">Bearbeiten</button>
                     <button type="button" class="dropdownOptionBtn deleteBtn">Löschen</button>
-                  </div>
-                  <div class="modal editWebsiteModal" role="dialog" aria-modal="true" aria-labelledby="editWebsiteModalTitle">
-                    <div class="modal-content">
-                      <h2 class="editWebsiteModalTitle">Website bearbeiten</h2>
-                      <form class="editWebsiteForm">
-                        <label class="greyLabel" for="editWebsiteNameInput">NAME</label>
-                        <input type="text" class="editWebsiteNameInput" placeholder="Name der Website">
-                        <label class="greyLabel" for="editWebsiteUrlInput">WEBSITE-ADRESSE</label>
-                        <input type="text" class="editWebsiteUrlInput" placeholder="URL der Website">
-                        <div class="modalActions">
-                          <button type="button" class="cancelEditWebsiteBtn">Abbrechen</button>
-                          <button type="submit" class="saveEditWebsiteBtn">Änderungen speichern</button>
-                        </div>
-                      </form>
-                    </div>
                   </div>
                 </div>
               </div>
@@ -161,6 +146,21 @@
             <p class="websiteUrl" id="websiteUrl1">https://www.website1.com</p>
           </a>
           
+        </div>
+        <div class="modal editWebsiteModal" role="dialog" aria-modal="true" aria-labelledby="editWebsiteModalTitle">
+          <div class="modal-content">
+            <h2 class="editWebsiteModalTitle">Website bearbeiten</h2>
+            <form class="editWebsiteForm">
+              <label class="greyLabel" for="editWebsiteNameInput">NAME</label>
+              <input type="text" class="editWebsiteNameInput" placeholder="Name der Website">
+              <label class="greyLabel" for="editWebsiteUrlInput">WEBSITE-ADRESSE</label>
+              <input type="text" class="editWebsiteUrlInput" placeholder="URL der Website">
+              <div class="modalActions">
+                <button type="button" class="cancelEditWebsiteBtn">Abbrechen</button>
+                <button type="submit" class="saveEditWebsiteBtn orangeBtn">Änderungen speichern</button>
+              </div>
+            </form>
+          </div>
         </div>
       </div>
     </div>

@@ -5,6 +5,10 @@ const addWebsiteForm = document.getElementById('addWebsiteForm');
 const cancelWebsiteBtn = document.getElementById('cancelWebsiteBtn');
 const addWebsiteConfirmBtn = document.getElementById('addWebsiteConfirmBtn');
 const websiteOptionsBtn = document.querySelector('.optionsBtn');
+const editModal = document.querySelector('.editWebsiteModal');
+const cancelEditBtn = editModal.querySelector('.cancelEditWebsiteBtn');
+const saveEditBtn = editModal.querySelector('.saveEditWebsiteBtn');
+let currentWebsiteItem = null;
 
 
 
@@ -87,12 +91,41 @@ websiteOptionsBtn.addEventListener('click', (event) => {
         const websiteName = websiteItem.querySelector('.websiteName').textContent;
         const websiteUrl = websiteItem.querySelector('.websiteUrl').textContent;
         const editModal = document.querySelector('.editWebsiteModal');
-        
-        editModal.style.display = 'block';
 
+        currentWebsiteItem = websiteItem;
+
+        editModal.style.display = 'block';
+        optionsContent.style.display = 'none';
     });
     deleteBtn.addEventListener('click', (event) => {
         event.preventDefault();
         websiteItem.remove();
     });
+});
+
+cancelEditBtn.addEventListener('click', () => {
+    editModal.style.display = 'none';
+});
+
+saveEditBtn.addEventListener('click', (event) => {
+    event.preventDefault();
+
+    const newWebsiteName = editModal.querySelector('.editWebsiteNameInput').value;
+    const newWebsiteUrl = editModal.querySelector('.editWebsiteUrlInput').value;
+    const newWebsiteUrlWithProtocol = `https://${newWebsiteUrl}`;
+
+    const oldWebsiteName = currentWebsiteItem.querySelector('.websiteName');
+    const oldWebsiteUrl = currentWebsiteItem.querySelector('.websiteUrl');
+
+    console.log("Old name:", oldWebsiteName.textContent);
+    console.log("Old URL:", oldWebsiteUrl.textContent);
+
+    console.log("New name:", newWebsiteName);
+    console.log("New URL:", newWebsiteUrl);
+
+    if (newWebsiteName && newWebsiteUrl) {
+        oldWebsiteName.textContent = newWebsiteName;
+        oldWebsiteUrl.textContent = newWebsiteUrlWithProtocol;
+    }
+    currentWebsiteItem.href = newWebsiteUrlWithProtocol;
 });
