@@ -40,6 +40,35 @@ button {
     border: 1px solid #3b3b3b;
     font-weight: bold;
 }
+.modal input[type="text"] {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #3b3b3b;
+    background-color: #252525;
+    color: white;
+}
+.modal input[type="text"]:focus {
+    outline: none;
+    border-color: #ffa200;
+}
+.modal form {
+    display: flex;
+    flex-direction: column;
+}
+.modal button {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #1d1d1d;
+    color: white;
+    border: 1px solid #363636;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
 #content {
     padding: 50px;
 }
@@ -176,6 +205,14 @@ button {
     justify-content: space-between;
     width: 100%;
 }
+.websiteActionBtn {
+    background-color: none;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
     
 .websiteIcon {
     width: 50px;
@@ -194,7 +231,7 @@ button {
     width: 22px;
     height: 22px;
 }
-.websiteActions {
+.ions {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -278,7 +315,7 @@ button {
     outline: none;
     border-color: #ffa200;
 }
-#cancelWebsiteBtn {
+.cancelBtn {
     background-color: #1d1d1d;
     color: white;
     border: 1px solid #363636;
@@ -286,4 +323,62 @@ button {
     border-radius: 8px;
     cursor: pointer;
     background-color: #252525;
+}
+.optionsDropdown {
+    position: relative;
+    display: inline-block;
+}
+.optionsDropdownContent {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    flex-direction: column;
+    background-color: #1d1d1d;
+    border: 1px solid #3b3b3b;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 200;
+    width: 100px;
+}
+.dropdownOptionBtn { 
+    background-color: #1d1d1d;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 200;
+}
+.deleteBtn {
+    color: #ff4d4d;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.editWebsiteModal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.editWebsiteModalTitle {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+.modal button.orangeBtn {
+    background-color: #ffa200;
+    color: black;
+    border: none;
+    margin-left: 5px;
 }
