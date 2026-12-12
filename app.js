@@ -4,7 +4,7 @@ const addWebsiteBtn = document.getElementById('addWebsiteBtn');
 const addWebsiteForm = document.getElementById('addWebsiteForm');
 const cancelWebsiteBtn = document.getElementById('cancelWebsiteBtn');
 const addWebsiteConfirmBtn = document.getElementById('addWebsiteConfirmBtn');
-const websiteOptionsBtn = document.querySelector('.optionsBtn');
+const websiteOptionsBtn = document.querySelectorAll('.optionsBtn');
 const editModal = document.querySelector('.editWebsiteModal');
 const cancelEditBtn = editModal.querySelector('.cancelEditWebsiteBtn');
 const saveEditBtn = editModal.querySelector('.saveEditWebsiteBtn');
@@ -31,9 +31,18 @@ cancelWebsiteBtn.addEventListener('click', () => {
 });
 addWebsiteConfirmBtn.addEventListener('click', (event) => {
     const websiteName = document.getElementById('websiteNameInput').value;
-    const websiteLink = document.getElementById('websiteUrlInput').value;
     const modal = document.getElementById('addWebsiteModal');
-    const websiteUrl = `https://${websiteLink}`;
+    const websiteLink = document.getElementById('websiteUrlInput').value;
+
+    let websiteUrl;
+
+    if (websiteLink.startsWith("https://")) {
+        websiteUrl = websiteLink;
+    }
+    else {
+        websiteUrl = `https://${websiteLink}`;
+    }
+    
 
     event.preventDefault();
     if (websiteName && websiteLink) {
@@ -54,11 +63,17 @@ addWebsiteConfirmBtn.addEventListener('click', (event) => {
                 <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Favorit">
                   <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
                 </svg>
-                <svg class="websiteActionIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-label="Weitere Optionen">
-                  <circle cx="5" cy="12" r="1.5" />
-                  <circle cx="12" cy="12" r="1.5" />
-                  <circle cx="19" cy="12" r="1.5" />
-                </svg>
+                <div class="optionsDropdown">
+                  <svg class="websiteActionIcon optionsBtn" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-label="Weitere Optionen">
+                    <circle cx="5" cy="12" r="1.5" />
+                    <circle cx="12" cy="12" r="1.5" />
+                    <circle cx="19" cy="12" r="1.5" />
+                  </svg>
+                  <div class="optionsDropdownContent">
+                    <button type="button" class="editBtn">Bearbeiten</button>
+                    <button type="button" class="deleteBtn">Löschen</button>
+                  </div>
+                </div>
               </div>
             </div>
             <h3 class="websiteName">${websiteName}</h3>
@@ -126,6 +141,9 @@ saveEditBtn.addEventListener('click', (event) => {
     if (newWebsiteName && newWebsiteUrl) {
         oldWebsiteName.textContent = newWebsiteName;
         oldWebsiteUrl.textContent = newWebsiteUrlWithProtocol;
+        
+        currentWebsiteItem.href = newWebsiteUrlWithProtocol;
+        editModal.style.display = 'none';
     }
-    currentWebsiteItem.href = newWebsiteUrlWithProtocol;
+    
 });
